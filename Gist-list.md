@@ -38,7 +38,7 @@
 
 ## Java
 - Dynamic favicon
-  -https://gist.github.com/hwshim0810/d9516942f7e779246756f63de2126e54
+  - https://gist.github.com/hwshim0810/d9516942f7e779246756f63de2126e54
 - SQLDate to string
   - https://gist.github.com/hwshim0810/42aab2aec41e5ed9b4cea85f08a5ec8e
 
