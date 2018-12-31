@@ -31,6 +31,8 @@
   - https://gist.github.com/hwshim0810/5ed853bae4129e4e330057214c7cb9fb
 - Django admin get image thumb
   - https://gist.github.com/hwshim0810/b9b6c06d58e8edb7a5b78dac283f8b79
+- Create temporary imagefile
+  - https://gist.github.com/hwshim0810/f25b462075b32299d7cdebfaf8cbe9a3
 
 ## Javascript
 - Get cookies
